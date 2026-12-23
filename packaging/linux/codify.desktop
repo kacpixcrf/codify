@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Codify
+Comment=Lightweight native code editor
+Exec=codify %F
+Icon=codify
+Categories=Development;TextEditor;IDE;
+Terminal=false
+StartupWMClass=codify
+MimeType=text/plain;
